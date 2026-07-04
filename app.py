@@ -88,3 +88,15 @@ if uploaded_file is not None:
     st.caption("Modelo entrenado con el dataset Fruits-360 de Kaggle")
 else:
     st.info("Sube una imagen para comenzar la clasificación.")
+
+# Footer con información del alumno
+st.markdown("---")
+st.markdown(
+    """
+    <div style='text-align: center; color: #888; font-size: 0.9em;'>
+        <b>José Carlos Torres Donaire</b> - 20211920141<br>
+        Clase: Inteligencia Artificial
+    </div>
+    """,
+    unsafe_allow_html=True
+)
