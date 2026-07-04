@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.env
+.vscode/
+.idea/
+*.ipynb_checkpoints/
+.tokensave/
+.claude/
